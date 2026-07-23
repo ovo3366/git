@@ -1,0 +1,466 @@
+{
+  "pages": [
+    {
+      "name": "首页",
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "enablePullDownRefresh": false
+      },
+      "meta": {
+        "noAuth": true
+      }
+    },
+    {
+      "name": "搜索",
+      "path": "pages/search/index",
+      "style": {
+        "navigationBarTitleText": "搜索",
+        "enablePullDownRefresh": false
+      },
+      "meta": {
+        "noAuth": true
+      }
+    },
+    {
+      "path": "pages/webview/webview",
+      "style": {
+        "navigationBarTitleText": "网址跳转"
+      },
+      "meta": {
+        "noAuth": true
+      }
+    },
+    {
+      "path": "pages/article/list",
+      "style": {
+        "navigationBarTitleText": "新闻资讯"
+      }
+    },
+    {
+      "path": "pages/article/index",
+      "style": {
+        "navigationBarTitleText": "新闻资讯"
+      },
+      "meta": {
+        "noAuth": true
+      }
+    },
+    {
+      "path": "pages/article/details",
+      "style": {
+        "navigationBarTitleText": "新闻资讯详情"
+      }
+    },
+    {
+      "path": "pages/notice/list",
+      "style": {
+        "navigationBarTitleText": "网站公告列表"
+      }
+    },
+    {
+      "path": "pages/notice/details",
+      "style": {
+        "navigationBarTitleText": "网站公告"
+      }
+    },
+            {
+      "path": "pages/club_information/list",
+      "style": {
+        "navigationBarTitleText": "社团信息"
+      },
+      "meta": {
+        "noAuth": true
+      }
+    },
+                  {
+      "path": "pages/user/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      },
+      "meta": {
+        "noAuth": true
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pagesA",
+      "pages": [
+        {
+          "path": "user/comment",
+          "style": {
+            "navigationBarTitleText": "我的评论"
+          }
+        },
+        {
+          "path": "user/collect",
+          "style": {
+            "navigationBarTitleText": "我的收藏"
+          }
+        },
+        {
+          "path": "user/praise",
+          "style": {
+            "navigationBarTitleText": "点赞记录"
+          }
+        },
+        {
+          "path": "user/releasing_notices",
+          "style": {
+            "navigationBarTitleText": "发布通知"
+          }
+        },
+        {
+          "path": "user/password",
+          "style": {
+            "navigationBarTitleText": "修改密码"
+          }
+        },
+        {
+          "path": "user/info",
+          "style": {
+            "navigationBarTitleText": "基本信息"
+          }
+        },
+        {
+          "path": "robotic/index",
+          "style": {
+            "navigationBarTitleText": "智能机器人"
+          }
+        },
+        {
+          "path": "user_center/index",
+          "style": {
+            "navigationBarTitleText": "",
+            "enablePullDownRefresh": false
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesB",
+      "pages": [
+        {
+          "path": "Intelligent-customer-service/Intelligent-customer-service",
+          "style": {
+            "navigationBarTitleText": "智能机器人",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "comment/table",
+          "style": {
+            "navigationBarTitleText": "评论管理"
+          }
+        },
+        {
+          "path": "comment/edit",
+          "style": {
+            "navigationBarTitleText": "评论"
+          }
+        },
+        {
+          "path": "comment/view",
+          "style": {
+            "navigationBarTitleText": "查看评论"
+          }
+        },
+        {
+          "path": "account/register",
+          "style": {
+            "navigationBarTitleText": "注册"
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+        {
+          "path": "authorization/authorization",
+          "style": {
+            "navigationBarTitleText": "QQ授权登录",
+            "enablePullDownRefresh": false
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+        {
+          "path": "authorization/authorization-weixin",
+          "style": {
+            "navigationBarTitleText": "微信授权登录",
+            "enablePullDownRefresh": false
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+        {
+          "path": "authorization/authorization-weibo",
+          "style": {
+            "navigationBarTitleText": "微博授权登录",
+            "enablePullDownRefresh": false
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+                            {
+          "name": "登录",
+          "path": "account/login",
+          "style": {
+            "navigationBarTitleText": "登录",
+            "enablePullDownRefresh": false
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+        {
+          "path": "account/forgot",
+          "style": {
+            "navigationBarTitleText": "找回密码"
+          },
+          "meta": {
+            "noAuth": true
+          }
+        },
+        {
+          "path": "media/video",
+          "style": {
+            "navigationBarTitleText": "视频",
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesC",
+      "pages": [
+                                                      // 社团信息列表路由
+        {
+          "path": "club_information/list",
+          "style": {
+            "navigationBarTitleText": "社团信息列表"
+          }
+        },
+            // 社团信息详情路由
+        {
+          "path": "club_information/details",
+          "style": {
+            "navigationBarTitleText": "社团信息"
+          }
+        },
+                  // 入团申请编辑路由
+        {
+          "path": "application_to_join_the_league/edit",
+          "style": {
+            "navigationBarTitleText": "入团申请"
+          }
+        },
+                        // 社团活动列表路由
+        {
+          "path": "club_activities/list",
+          "style": {
+            "navigationBarTitleText": "社团活动列表"
+          }
+        },
+            // 社团活动详情路由
+        {
+          "path": "club_activities/details",
+          "style": {
+            "navigationBarTitleText": "社团活动"
+          }
+        },
+                              // 报名信息编辑路由
+        {
+          "path": "registration_information/edit",
+          "style": {
+            "navigationBarTitleText": "报名信息"
+          }
+        },
+                                                  // 普通用户列表路由
+        {
+            "path": "regular_user/table",
+            "style": {
+              "navigationBarTitleText": "普通用户列表"
+            }
+        },
+        // 普通用户编辑路由
+        {
+            "path": "regular_user/view",
+            "style": {
+              "navigationBarTitleText": "普通用户详情"
+            }
+        },
+                    // 社团用户列表路由
+        {
+            "path": "community_users/table",
+            "style": {
+              "navigationBarTitleText": "社团用户列表"
+            }
+        },
+        // 社团用户编辑路由
+        {
+            "path": "community_users/view",
+            "style": {
+              "navigationBarTitleText": "社团用户详情"
+            }
+        },
+                    // 社团类型列表路由
+        {
+            "path": "club_type/table",
+            "style": {
+              "navigationBarTitleText": "社团类型列表"
+            }
+        },
+        // 社团类型编辑路由
+        {
+            "path": "club_type/view",
+            "style": {
+              "navigationBarTitleText": "社团类型详情"
+            }
+        },
+                    // 社团信息列表路由
+        {
+            "path": "club_information/table",
+            "style": {
+              "navigationBarTitleText": "社团信息列表"
+            }
+        },
+        // 社团信息编辑路由
+        {
+            "path": "club_information/view",
+            "style": {
+              "navigationBarTitleText": "社团信息详情"
+            }
+        },
+                    // 入团申请列表路由
+        {
+            "path": "application_to_join_the_league/table",
+            "style": {
+              "navigationBarTitleText": "入团申请列表"
+            }
+        },
+        // 入团申请编辑路由
+        {
+            "path": "application_to_join_the_league/view",
+            "style": {
+              "navigationBarTitleText": "入团申请详情"
+            }
+        },
+                    // 社团活动列表路由
+        {
+            "path": "club_activities/table",
+            "style": {
+              "navigationBarTitleText": "社团活动列表"
+            }
+        },
+        // 社团活动编辑路由
+        {
+            "path": "club_activities/view",
+            "style": {
+              "navigationBarTitleText": "社团活动详情"
+            }
+        },
+                    // 活动类型列表路由
+        {
+            "path": "activity_type/table",
+            "style": {
+              "navigationBarTitleText": "活动类型列表"
+            }
+        },
+        // 活动类型编辑路由
+        {
+            "path": "activity_type/view",
+            "style": {
+              "navigationBarTitleText": "活动类型详情"
+            }
+        },
+                    // 报名信息列表路由
+        {
+            "path": "registration_information/table",
+            "style": {
+              "navigationBarTitleText": "报名信息列表"
+            }
+        },
+        // 报名信息编辑路由
+        {
+            "path": "registration_information/view",
+            "style": {
+              "navigationBarTitleText": "报名信息详情"
+            }
+        },
+                    // 签到信息列表路由
+        {
+            "path": "check_in_information/table",
+            "style": {
+              "navigationBarTitleText": "签到信息列表"
+            }
+        },
+        // 签到信息编辑路由
+        {
+            "path": "check_in_information/view",
+            "style": {
+              "navigationBarTitleText": "签到信息详情"
+            }
+        },
+                    // 签退信息列表路由
+        {
+          "path": "sign_off_information/table",
+          "style": {
+            "navigationBarTitleText": "签退信息列表"
+          }
+        },
+        // 签退信息编辑路由
+        {
+          "path": "sign_off_information/view",
+          "style": {
+            "navigationBarTitleText": "签退信息详情"
+          }
+        }
+            ]
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uniapp-ma-template",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#F8F8F8",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#8a8a8a",
+    "selectedColor": "#3388FF",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": ""
+      },
+              {
+        "pagePath": "pages/club_information/list",
+        "text": ""
+      },
+                        {
+        "pagePath": "pages/article/index",
+        "text": ""
+      },
+      {
+        "pagePath": "pages/user/index",
+        "text": ""
+      }
+    ]
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "tui-(.*)": "@/components/thorui/tui-$1/tui-$1.vue",
+      "^tn-(.*)": "@/tuniao-ui/components/tn-$1/tn-$1.vue",
+      "^c-(.*)": "@/custom-ui/c-$1/c-$1.vue",
+      "^u-(.*)": "@dcloudio/uniui/lib/u-$1/u-$1.vue"
+    }
+  }
+}
